@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f5f2eb;
+    color: #2c2418;
+    line-height: 1.4;
+}
+
+.app-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f5f2eb;
+    min-height: 100vh;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+.header {
+    background: #2c2418;
+    color: #fff;
+    padding: 24px 20px 20px;
+    border-radius: 0 0 24px 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    font-size: 32px;
+}
+
+.logo-text {
+    letter-spacing: -0.5px;
+}
+
+.logo-accent {
+    color: #c7a55b;
+}
+
+.header-subtitle {
+    font-size: 14px;
+    opacity: 0.7;
+    margin-top: 6px;
+}
+
+.search-section {
+    padding: 16px 16px 8px;
+    background: #f5f2eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 48px;
+    padding: 6px 16px;
+    gap: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border: 1px solid #e8e0d3;
+}
+
+.search-icon {
+    font-size: 18px;
+    color: #a18e6f;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    padding: 12px 0;
+    font-size: 16px;
+    background: transparent;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+
+.filter-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 32px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    color: #5a4a33;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filter-btn.active {
+    background: #2c2418;
+    color: #fff;
+}
+
+.results-info {
+    padding: 4px 20px 12px;
+    font-size: 13px;
+    color: #7a684e;
+}
+
+.cards-grid {
+    padding: 0 16px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.recipe-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.1s ease;
+    border: 1px solid #ece3d8;
+}
+
+.recipe-card:active {
+    transform: scale(0.99);
+}
+
+.card-header {
+    display: flex;
+    gap: 14px;
+    padding: 16px;
+    padding-bottom: 8px;
+}
+
+.card-icon {
+    width: 64px;
+    height: 64px;
+    background: #f0ebe2;
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.card-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-title-section {
+    flex: 1;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2c2418;
+    margin-bottom: 4px;
+}
+
+.card-category {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+    background: #e8e0d3;
+    color: #5a4a33;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.card-content {
+    padding: 0 16px 12px;
+}
+
+.ingredients {
+    background: #faf8f4;
+    padding: 10px 12px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.ingredients-title {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #a18e6f;
+    margin-bottom: 6px;
+}
+
+.ingredients-text {
+    font-size: 13px;
+    color: #3a3226;
+    line-height: 1.4;
+}
+
+.recipe {
+    margin-bottom: 12px;
+}
+
+.recipe-title {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #a18e6f;
+    margin-bottom: 6px;
+}
+
+.recipe-text {
+    font-size: 13px;
+    color: #3a3226;
+    line-height: 1.4;
+}
+
+.nutrition {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 8px;
+    border-top: 1px solid #ece3d8;
+    margin-top: 6px;
+}
+
+.nutri-item {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    font-size: 12px;
+}
+
+.nutri-label {
+    font-weight: 500;
+    color: #7a684e;
+}
+
+.nutri-value {
+    font-weight: 700;
+    color: #2c2418;
+}
+
+.loading {
+    text-align: center;
+    padding: 48px;
+    color: #a18e6f;
+}
+
+.footer {
+    text-align: center;
+    padding: 24px 16px 32px;
+    font-size: 11px;
+    color: #a18e6f;
+    border-top: 1px solid #e8e0d3;
+    margin-top: 8px;
+}
+
+.footer p {
+    margin: 4px 0;
+}
+
+.no-image-fallback {
+    font-size: 32px;
+}
+
+/* Иконки в блоке питания */
+.nutri-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+}
+
+.nutri-item img {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.nutri-value {
+    font-weight: 700;
+    color: #2c2418;
+}
+
+.nutri-label {
+    font-weight: 500;
+    color: #7a684e;
+}
+
+/* Иконка поиска */
+.search-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+}
+
+/* Логотип */
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
